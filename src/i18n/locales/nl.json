@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Tjans 3D Design",
+    "subtitle": "Teken kamers in 2D, bekijk direct in 3D"
+  },
+  "tools": {
+    "select": "Selecteren",
+    "wall": "Muur",
+    "door": "Deur",
+    "window": "Raam"
+  },
+  "panels": {
+    "plan2d": "Grondplan",
+    "view3d": "3D-weergave"
+  },
+  "actions": {
+    "delete": "Verwijderen",
+    "reset": "Plan wissen",
+    "language": "Taal"
+  },
+  "hints": {
+    "wallTool": "Klik om een muur te starten, klik opnieuw om te beëindigen. Escape annuleert.",
+    "selectTool": "Klik op een muur om te selecteren. Delete verwijdert de selectie.",
+    "emptyPlan": "Begin met het tekenen van muren op het raster."
+  },
+  "units": {
+    "meters": "meter",
+    "centimeters": "centimeter"
+  },
+  "status": {
+    "walls": "{{count}} muren",
+    "selected": "Geselecteerd: muur {{id}}"
+  }
+}

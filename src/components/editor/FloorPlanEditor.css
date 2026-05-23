@@ -1,0 +1,76 @@
+.floor-plan-editor {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--surface-elevated);
+  border-right: 1px solid var(--border);
+}
+
+.panel-header {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.panel-header h2 {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.panel-hint {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.floor-plan-canvas {
+  flex: 1;
+  display: block;
+  cursor: crosshair;
+  touch-action: none;
+}
+
+.canvas-bg {
+  fill: #f8fafc;
+}
+
+.grid-line {
+  stroke: #e2e8f0;
+  stroke-width: 1;
+}
+
+.grid-line--major {
+  stroke: #cbd5e1;
+}
+
+.axis-line {
+  stroke: #64748b;
+  stroke-width: 1.5;
+}
+
+.wall-line {
+  stroke: #334155;
+  stroke-linecap: round;
+}
+
+.wall-group--selected .wall-line {
+  stroke: #2563eb;
+}
+
+.wall-label {
+  font-size: 11px;
+  fill: #475569;
+  pointer-events: none;
+}
+
+.wall-draft {
+  stroke: #2563eb;
+  stroke-dasharray: 6 4;
+  stroke-linecap: round;
+  pointer-events: none;
+}
+
+.empty-hint {
+  fill: #94a3b8;
+  font-size: 14px;
+}

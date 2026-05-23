@@ -1,0 +1,34 @@
+{
+  "app": {
+    "title": "Tjans 3D Design",
+    "subtitle": "Draw rooms in 2D, preview instantly in 3D"
+  },
+  "tools": {
+    "select": "Select",
+    "wall": "Wall",
+    "door": "Door",
+    "window": "Window"
+  },
+  "panels": {
+    "plan2d": "Floor plan",
+    "view3d": "3D view"
+  },
+  "actions": {
+    "delete": "Delete",
+    "reset": "Clear plan",
+    "language": "Language"
+  },
+  "hints": {
+    "wallTool": "Click to start a wall, click again to finish. Escape cancels.",
+    "selectTool": "Click a wall to select it. Delete removes the selection.",
+    "emptyPlan": "Start by drawing walls on the grid."
+  },
+  "units": {
+    "meters": "metres",
+    "centimeters": "centimetres"
+  },
+  "status": {
+    "walls": "{{count}} walls",
+    "selected": "Selected: wall {{id}}"
+  }
+}

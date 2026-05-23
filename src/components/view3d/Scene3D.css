@@ -1,0 +1,15 @@
+.scene-3d {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--surface-elevated);
+}
+
+.scene-3d__canvas {
+  flex: 1;
+  min-height: 0;
+}
+
+.scene-3d__canvas canvas {
+  display: block;
+}
