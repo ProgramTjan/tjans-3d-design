@@ -1,7 +1,7 @@
 {
   "name": "tjans-3d-design",
   "private": true,
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Tjans 3D Design — eenvoudig kamers indelen voor binnenhuisarchitectuur",
   "type": "module",
   "scripts": {

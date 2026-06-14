@@ -1,27 +1,49 @@
 {
   "app": {
     "title": "Tjans 3D Design",
-    "subtitle": "Teken kamers in 2D, bekijk direct in 3D"
+    "subtitle": "Teken kamers in 2D, plaats items en bekijk direct in 3D"
   },
   "tools": {
     "select": "Selecteren",
     "wall": "Muur",
+    "place": "Plaatsen",
+    "pan": "Pannen",
+    "shape": "Vorm",
     "door": "Deur",
     "window": "Raam"
   },
   "panels": {
     "plan2d": "Grondplan",
-    "view3d": "3D-weergave"
+    "view3d": "3D-weergave",
+    "catalog": "Bibliotheek",
+    "inspector": "Eigenschappen"
   },
   "actions": {
     "delete": "Verwijderen",
     "reset": "Plan wissen",
-    "language": "Taal"
+    "language": "Taal",
+    "project": "Project",
+    "tools": "Gereedschap",
+    "history": "Geschiedenis",
+    "save": "Opslaan",
+    "load": "Openen",
+    "examples": "Voorbeelden",
+    "undo": "Ongedaan",
+    "redo": "Opnieuw",
+    "resetView": "Beeld reset",
+    "close": "Sluiten"
   },
   "hints": {
-    "wallTool": "Klik om een muur te starten, klik opnieuw om te beëindigen. Escape annuleert.",
-    "selectTool": "Klik op een muur om te selecteren. Delete verwijdert de selectie.",
-    "emptyPlan": "Begin met het tekenen van muren op het raster."
+    "wallTool": "Klik start- en eindpunt. Muren snap automatisch aan elkaar. Escape annuleert.",
+    "selectTool": "Selecteer en sleep om te verplaatsen. Blauwe punten zijn muuruiteinden. Delete verwijdert.",
+    "placeOpening": "Kies een deur of raam in de bibliotheek en klik op een muur.",
+    "placeItem": "Kies een item in de bibliotheek en klik op de gewenste plek.",
+    "panTool": "Sleep om het grondplan te verschuiven. Scroll om te zoomen.",
+    "catalog": "Kies een item en gebruik de Plaatsen-tool om het toe te voegen.",
+    "shapeCatalog": "Kies een vorm en teken in het grondplan. Kolom = 1 klik, rechthoek = 2 klikken.",
+    "shapeTool": "Klik om te tekenen. Rechthoek: start- en eindpunt. Kolom: één klik. Escape annuleert.",
+    "view3d": "Sleep om te draaien — volledig 360°, ook onder de vloer. Scroll om te zoomen.",
+    "emptyPlan": "Begin met tekenen, open een voorbeeld of laad een project."
   },
   "units": {
     "meters": "meter",
@@ -29,6 +51,128 @@
   },
   "status": {
     "walls": "{{count}} muren",
-    "selected": "Geselecteerd: muur {{id}}"
+    "openings": "{{count}} openingen",
+    "items": "{{count}} items",
+    "shapes": "{{count}} vormen",
+    "rooms": "{{count}} kamers",
+    "selectedType": "Geselecteerd: {{type}}"
+  },
+  "selection": {
+    "wall": "muur",
+    "opening": "opening",
+    "item": "item",
+    "shape": "vorm"
+  },
+  "shapes": {
+    "floorZone": "Vloerzone",
+    "platform": "Platform",
+    "column": "Kolom",
+    "partition": "Scheidingswand",
+    "islandDeck": "Werkblad (verhoogd)"
+  },
+  "file": {
+    "saved": "Opgeslagen als {{name}}",
+    "loaded": "{{name}} geopend",
+    "errorLoad": "Kan bestand niet openen: {{message}}",
+    "errorUnknown": "Onbekende fout bij openen.",
+    "resetConfirm": "Weet je zeker dat je het huidige plan wilt wissen?"
+  },
+  "examples": {
+    "title": "Voorbeeldprojecten",
+    "subtitle": "Laad een kant-en-klaar ontwerp om direct te verkennen of aan te passen.",
+    "studio": "Studio appartement",
+    "studioDesc": "Open woonruimte met apart badkamerhoekje en keuken.",
+    "livingKitchen": "Woonkamer + keuken",
+    "livingKitchenDesc": "L-vormige woonkamer met eettafel en keukeneiland.",
+    "bedroom": "Slaapkamer",
+    "bedroomDesc": "Slaapkamer met bed, kast en werkplek.",
+    "bathroom": "Badkamer",
+    "bathroomDesc": "Compacte badkamer met douche, bad en sanitair.",
+    "office": "Kantoor / studeerkamer",
+    "officeDesc": "Werkkamer met bureau, stoel en kast.",
+    "walls": "muren",
+    "openings": "openingen",
+    "items": "items",
+    "confirm": "Nogmaals klikken om te laden"
+  },
+  "catalog": {
+    "categories": {
+      "openings": "Deuren & ramen",
+      "furniture": "Meubels",
+      "kitchen": "Keuken",
+      "bathroom": "Badkamer",
+      "shapes": "Vormen & zones"
+    },
+    "doorStandard": "Standaard deur",
+    "doorStandardDesc": "90 cm binnendeur",
+    "doorWide": "Brede deur",
+    "doorWideDesc": "100 cm binnendeur",
+    "doorDouble": "Dubbele deur",
+    "doorDoubleDesc": "160 cm dubbele deur",
+    "windowStandard": "Standaard raam",
+    "windowStandardDesc": "120 cm breed raam",
+    "windowWide": "Breed raam",
+    "windowWideDesc": "200 cm breed raam",
+    "windowNarrow": "Smal raam",
+    "windowNarrowDesc": "60 cm smal raam",
+    "sofa": "Bank",
+    "sofaDesc": "3-zits bank",
+    "bedDouble": "Tweepersoonsbed",
+    "bedDoubleDesc": "180 cm bed",
+    "bedSingle": "Eenpersoonsbed",
+    "bedSingleDesc": "100 cm bed",
+    "diningTable": "Eettafel",
+    "diningTableDesc": "Tafel voor 4 personen",
+    "desk": "Bureau",
+    "deskDesc": "Werkbureau",
+    "chair": "Stoel",
+    "chairDesc": "Eet- of bureaukstoel",
+    "wardrobe": "Kledingkast",
+    "wardrobeDesc": "Brede kast",
+    "kitchenCounter": "Keukenblok",
+    "kitchenCounterDesc": "Rechte keukenopstelling",
+    "kitchenIsland": "Keukeneiland",
+    "kitchenIslandDesc": "Vrijstaand keukeneiland",
+    "toilet": "Toilet",
+    "toiletDesc": "Staand toilet",
+    "sink": "Wastafel",
+    "sinkDesc": "Wastafelmeubel",
+    "bathtub": "Bad",
+    "bathtubDesc": "Ligbad",
+    "shower": "Douche",
+    "showerDesc": "Douchecabine"
+  },
+  "inspector": {
+    "untitled": "Naamloos project",
+    "settings": "Instellingen",
+    "gridSize": "Rastergrootte",
+    "wallHeight": "Wandhoogte",
+    "wallThickness": "Wanddikte",
+    "unit": "Eenheid",
+    "showRooms": "Kamers tonen",
+    "showDimensions": "Maten tonen",
+    "rooms": "Kamers",
+    "noRooms": "Nog geen gesloten kamers gedetecteerd.",
+    "room": "Kamer {{index}}",
+    "selection": "Selectie",
+    "nothingSelected": "Niets geselecteerd",
+    "wall": "Muur",
+    "height": "Hoogte",
+    "width": "Breedte",
+    "depth": "Diepte",
+    "openingWidth": "Breedte opening",
+    "openingHeight": "Hoogte opening",
+    "rotateLeft": "Draai links",
+    "rotateRight": "Draai rechts",
+    "summary": "Overzicht",
+    "shape": "Vorm",
+    "shapeKind": "Vormtype",
+    "shapeRectangle": "Rechthoek",
+    "shapeCircle": "Cirkel",
+    "elevation": "Hoogte t.o.v. vloer",
+    "cornerRadius": "Afronding",
+    "opacity": "Doorzichtigheid",
+    "colorTop": "Kleur boven",
+    "colorBottom": "Kleur onder"
   }
 }

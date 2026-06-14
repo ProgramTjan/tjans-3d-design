@@ -73,6 +73,19 @@
   font-size: 0.78rem;
 }
 
+.toolbar__file-input {
+  display: none;
+}
+
+.toolbar__feedback {
+  font-size: 0.78rem;
+  color: #166534;
+}
+
+.toolbar__feedback--error {
+  color: #b91c1c;
+}
+
 @media (max-width: 900px) {
   .toolbar {
     width: 100%;

@@ -1,27 +1,49 @@
 {
   "app": {
     "title": "Tjans 3D Design",
-    "subtitle": "Draw rooms in 2D, preview instantly in 3D"
+    "subtitle": "Draw rooms in 2D, place items and preview instantly in 3D"
   },
   "tools": {
     "select": "Select",
     "wall": "Wall",
+    "place": "Place",
+    "pan": "Pan",
+    "shape": "Shape",
     "door": "Door",
     "window": "Window"
   },
   "panels": {
     "plan2d": "Floor plan",
-    "view3d": "3D view"
+    "view3d": "3D view",
+    "catalog": "Library",
+    "inspector": "Properties"
   },
   "actions": {
     "delete": "Delete",
     "reset": "Clear plan",
-    "language": "Language"
+    "language": "Language",
+    "project": "Project",
+    "tools": "Tools",
+    "history": "History",
+    "save": "Save",
+    "load": "Open",
+    "examples": "Examples",
+    "undo": "Undo",
+    "redo": "Redo",
+    "resetView": "Reset view",
+    "close": "Close"
   },
   "hints": {
-    "wallTool": "Click to start a wall, click again to finish. Escape cancels.",
-    "selectTool": "Click a wall to select it. Delete removes the selection.",
-    "emptyPlan": "Start by drawing walls on the grid."
+    "wallTool": "Click start and end points. Walls snap together. Escape cancels.",
+    "selectTool": "Select and drag to move. Blue dots are wall endpoints. Delete removes selection.",
+    "placeOpening": "Pick a door or window from the library and click a wall.",
+    "placeItem": "Pick an item from the library and click to place it.",
+    "panTool": "Drag to pan the floor plan. Scroll to zoom.",
+    "catalog": "Choose an item and use the Place tool to add it.",
+    "shapeCatalog": "Pick a shape and draw on the floor plan. Column = 1 click, rectangle = 2 clicks.",
+    "shapeTool": "Click to draw. Rectangle: start and end. Column: single click. Escape cancels.",
+    "view3d": "Drag to orbit — full 360°, including below the floor. Scroll to zoom.",
+    "emptyPlan": "Start drawing, open an example or load a project."
   },
   "units": {
     "meters": "metres",
@@ -29,6 +51,128 @@
   },
   "status": {
     "walls": "{{count}} walls",
-    "selected": "Selected: wall {{id}}"
+    "openings": "{{count}} openings",
+    "items": "{{count}} items",
+    "shapes": "{{count}} shapes",
+    "rooms": "{{count}} rooms",
+    "selectedType": "Selected: {{type}}"
+  },
+  "selection": {
+    "wall": "wall",
+    "opening": "opening",
+    "item": "item",
+    "shape": "shape"
+  },
+  "shapes": {
+    "floorZone": "Floor zone",
+    "platform": "Platform",
+    "column": "Column",
+    "partition": "Partition",
+    "islandDeck": "Raised deck"
+  },
+  "file": {
+    "saved": "Saved as {{name}}",
+    "loaded": "Opened {{name}}",
+    "errorLoad": "Could not open file: {{message}}",
+    "errorUnknown": "Unknown error while opening.",
+    "resetConfirm": "Are you sure you want to clear the current plan?"
+  },
+  "examples": {
+    "title": "Example projects",
+    "subtitle": "Load a ready-made design to explore or customise.",
+    "studio": "Studio apartment",
+    "studioDesc": "Open living space with bathroom nook and kitchen.",
+    "livingKitchen": "Living room + kitchen",
+    "livingKitchenDesc": "L-shaped living area with dining table and kitchen island.",
+    "bedroom": "Bedroom",
+    "bedroomDesc": "Bedroom with bed, wardrobe and desk.",
+    "bathroom": "Bathroom",
+    "bathroomDesc": "Compact bathroom with shower, bath and fixtures.",
+    "office": "Office / study",
+    "officeDesc": "Study with desk, chair and wardrobe.",
+    "walls": "walls",
+    "openings": "openings",
+    "items": "items",
+    "confirm": "Click again to load"
+  },
+  "catalog": {
+    "categories": {
+      "openings": "Doors & windows",
+      "furniture": "Furniture",
+      "kitchen": "Kitchen",
+      "bathroom": "Bathroom",
+      "shapes": "Shapes & zones"
+    },
+    "doorStandard": "Standard door",
+    "doorStandardDesc": "90 cm interior door",
+    "doorWide": "Wide door",
+    "doorWideDesc": "100 cm interior door",
+    "doorDouble": "Double door",
+    "doorDoubleDesc": "160 cm double door",
+    "windowStandard": "Standard window",
+    "windowStandardDesc": "120 cm wide window",
+    "windowWide": "Wide window",
+    "windowWideDesc": "200 cm wide window",
+    "windowNarrow": "Narrow window",
+    "windowNarrowDesc": "60 cm narrow window",
+    "sofa": "Sofa",
+    "sofaDesc": "3-seater sofa",
+    "bedDouble": "Double bed",
+    "bedDoubleDesc": "180 cm bed",
+    "bedSingle": "Single bed",
+    "bedSingleDesc": "100 cm bed",
+    "diningTable": "Dining table",
+    "diningTableDesc": "Table for 4",
+    "desk": "Desk",
+    "deskDesc": "Work desk",
+    "chair": "Chair",
+    "chairDesc": "Dining or desk chair",
+    "wardrobe": "Wardrobe",
+    "wardrobeDesc": "Wide wardrobe",
+    "kitchenCounter": "Kitchen run",
+    "kitchenCounterDesc": "Straight kitchen counter",
+    "kitchenIsland": "Kitchen island",
+    "kitchenIslandDesc": "Freestanding island",
+    "toilet": "Toilet",
+    "toiletDesc": "Floor-mounted toilet",
+    "sink": "Sink",
+    "sinkDesc": "Vanity sink",
+    "bathtub": "Bathtub",
+    "bathtubDesc": "Bath tub",
+    "shower": "Shower",
+    "showerDesc": "Shower enclosure"
+  },
+  "inspector": {
+    "untitled": "Untitled project",
+    "settings": "Settings",
+    "gridSize": "Grid size",
+    "wallHeight": "Wall height",
+    "wallThickness": "Wall thickness",
+    "unit": "Unit",
+    "showRooms": "Show rooms",
+    "showDimensions": "Show dimensions",
+    "rooms": "Rooms",
+    "noRooms": "No closed rooms detected yet.",
+    "room": "Room {{index}}",
+    "selection": "Selection",
+    "nothingSelected": "Nothing selected",
+    "wall": "Wall",
+    "height": "Height",
+    "width": "Width",
+    "depth": "Depth",
+    "openingWidth": "Opening width",
+    "openingHeight": "Opening height",
+    "rotateLeft": "Rotate left",
+    "rotateRight": "Rotate right",
+    "summary": "Summary",
+    "shape": "Shape",
+    "shapeKind": "Shape type",
+    "shapeRectangle": "Rectangle",
+    "shapeCircle": "Circle",
+    "elevation": "Elevation",
+    "cornerRadius": "Corner radius",
+    "opacity": "Opacity",
+    "colorTop": "Top colour",
+    "colorBottom": "Bottom colour"
   }
 }

@@ -1,0 +1,92 @@
+.examples-dialog__backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+  padding: 1rem;
+}
+
+.examples-dialog {
+  width: min(920px, 100%);
+  max-height: 90vh;
+  overflow: auto;
+  background: var(--surface);
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(15, 23, 42, 0.2);
+}
+
+.examples-dialog header,
+.examples-dialog footer {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.examples-dialog footer {
+  border-bottom: none;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: flex-end;
+}
+
+.examples-dialog header h2,
+.examples-dialog header p {
+  margin: 0;
+}
+
+.examples-dialog header p {
+  margin-top: 0.35rem;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.examples-dialog__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.85rem;
+  padding: 1.25rem;
+}
+
+.example-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  background: var(--surface-elevated);
+  text-align: left;
+  cursor: pointer;
+}
+
+.example-card:hover {
+  border-color: #2563eb;
+}
+
+.example-card--confirm {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.example-card span,
+.example-card small,
+.example-card em {
+  color: var(--text-muted);
+  font-size: 0.82rem;
+}
+
+.example-card em {
+  color: #1d4ed8;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.examples-dialog__close {
+  border: 1px solid var(--border);
+  background: var(--surface-elevated);
+  border-radius: 8px;
+  padding: 0.55rem 0.9rem;
+  cursor: pointer;
+}
